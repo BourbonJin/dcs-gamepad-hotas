@@ -102,7 +102,7 @@ local diff = {
 				[1] = {
 					["filter"] = {
 						["curvature"] = {
-							[1] = 0.21,
+							[1] = 0.2,
 						},
 						["deadzone"] = 0.01,
 						["hardwareDetent"] = false,
