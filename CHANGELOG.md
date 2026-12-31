@@ -2,7 +2,12 @@
 
 本仓库遵循 [Keep a Changelog](https://keepachangelog.com/zh-CN/1.1.0/) 与 [语义化版本](https://semver.org/lang/zh-CN/)。
 
-## [Unreleased]
+## [v1.1.0] - 2026-12-31
+
+### Added
+- **F/A-18C Lot 20 正式版**：补齐 `README.md`、`CHANGELOG.md` 与 5 张配图（官方手册 3 张 + 白底极简无框手柄映射图解 2 张）。
+- **F-15C (FC3) 正式版**：补齐 `README.md`、`CHANGELOG.md` 与 5 张配图（官方手册驾驶舱/VSD RWS/TWS 3 张 + 白底极简无框手柄映射图解 2 张）。
+- 发布 `v1.1.0` 全机型打包资产（含各机型独立 zip 与全集合 zip）。
 
 ### Changed
 - 统一将仓库内全部机型（`F-16C`、`F/A-18C`、`F-15C`）`.diff.lua` 中所有轴命令的曲率 (`curvature`) 调整为 `0.2`。

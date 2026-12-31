@@ -13,9 +13,9 @@
 
 | 机型 | 状态 | 最新版本 | 配置与图解 |
 | --- | --- | --- | --- |
-| **F-16C Block 50** | 正式版（含完整图解） | `v1.0.0` | [查看目录](aircraft/f-16c/README.md) · [下载 Release](https://github.com/BourbonJin/dcs-gamepad-hotas/releases/tag/v1.0.0) |
-| **F/A-18C Hornet** | 草稿归档（`.diff.lua` 已收录，待配图解） | `draft` | [查看目录](aircraft/fa-18c/README.md) |
-| **F-15C (FC3)** | 草稿归档（`.diff.lua` 已收录，待配图解） | `draft` | [查看目录](aircraft/f-15c/README.md) |
+| **F-16C Block 50** | 正式版（含完整图解） | `v1.1.0` | [查看目录](aircraft/f-16c/README.md) · [下载 Release](https://github.com/BourbonJin/dcs-gamepad-hotas/releases/tag/v1.1.0) |
+| **F/A-18C Lot 20** | 正式版（含完整图解） | `v1.1.0` | [查看目录](aircraft/fa-18c/README.md) · [下载 Release](https://github.com/BourbonJin/dcs-gamepad-hotas/releases/tag/v1.1.0) |
+| **F-15C (FC3)** | 正式版（含完整图解） | `v1.1.0` | [查看目录](aircraft/f-15c/README.md) · [下载 Release](https://github.com/BourbonJin/dcs-gamepad-hotas/releases/tag/v1.1.0) |
 | **JF-17 Thunder** | 规划中 | — | — |
 
 ---
@@ -53,13 +53,21 @@ dcs-gamepad-hotas/
 ├── CHANGELOG.md                       # 系列版本更新日志
 ├── LICENSE                            # MIT 开源许可
 ├── aircraft/
-│   ├── f-16c/                         # 第一期：F-16C Block 50（正式版 v1.0.0）
+│   ├── f-16c/                         # F-16C Block 50（正式版 v1.1.0）
 │   │   ├── README.md                  # 图解、轴参数与完整键位表
 │   │   ├── CHANGELOG.md               # 机型专属更新日志
 │   │   ├── config/f16c-controller.diff.lua
 │   │   └── assets/                    # 侧杆/油门/空战速查/手柄分层图解
-│   ├── fa-18c/                        # F/A-18C Hornet（草稿归档）
-│   └── f-15c/                         # F-15C FC3（草稿归档）
+│   ├── fa-18c/                        # F/A-18C Lot 20（正式版 v1.1.0）
+│   │   ├── README.md
+│   │   ├── CHANGELOG.md
+│   │   ├── config/fa18c-controller.diff.lua
+│   │   └── assets/                    # 驾驶杆/油门/TDC/白底极简手柄图解
+│   └── f-15c/                         # F-15C FC3（正式版 v1.1.0）
+│       ├── README.md
+│       ├── CHANGELOG.md
+│       ├── config/f15c-controller.diff.lua
+│       └── assets/                    # 驾驶舱/VSD 雷达/白底极简手柄图解
 └── templates/
     └── aircraft-README-template.md    # 新增机型文档模板
 ```
